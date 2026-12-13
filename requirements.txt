@@ -1,0 +1,7 @@
+anthropic>=2.20
+aiogram>=3.13,<4
+aiosqlite>=0.20
+python-dotenv>=1.0
+tzdata>=2024.1
+pytest>=8
+pytest-asyncio>=0.24
