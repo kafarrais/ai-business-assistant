@@ -8,6 +8,10 @@ Built on Claude (Anthropic API) with tool use: the AI decides what to do, and th
 
 ## Example conversation
 
+![Real conversation with the assistant](docs/dialog.png)
+
+The same flow in English:
+
 ```
 Client:    How much is a haircut with beard? Do you have anything tomorrow after 6?
 Assistant: Haircut + beard is 700 UAH and takes 90 minutes. Tomorrow I have 18:00 or 18:30.
@@ -84,6 +88,10 @@ python -m pytest -q
 **ИИ-администратор для бизнеса в сфере услуг. Понимает обычные сообщения («можно на стрижку с бородой завтра после 18?»), отвечает на вопросы по прайсу и FAQ, записывает и отменяет визиты, а при необходимости передаёт разговор живому менеджеру.**
 
 Работает на Claude (Anthropic API) с инструментами: ИИ решает, что сделать, а код бота выполняет само действие (проверяет свободное время, пишет в базу).
+
+### Пример диалога
+
+На скриншоте выше реальный диалог: клиент пишет «есть окно на завтра на обед, времени около часа», ассистент сам подбирает подходящие услуги, свободное время и записывает.
 
 ### Возможности
 
